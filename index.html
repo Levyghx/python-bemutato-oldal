@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-sm bg-dark navbar-dark fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="img/logo.png" alt="Avatar Logo" style="width:60px;"> 
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="#elagazasok">Elágazás</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#fuggveny">Saját függvény készítése</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#fajlkezeles">Fájlkezelés</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#kivetelkezeles">Kivételkezelés</a>
+        </li> 
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Adattípusok</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#adattipus1">Egyszerű adattípusok</a></li>
+            <li><a class="dropdown-item" href="#adattipus2">Összetett adattípusok</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Ciklusok</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#for">For ciklus</a></li>
+            <li><a class="dropdown-item" href="#while">While ciklus</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<br>
+<br>
+<div class="hero-image">
+  <div class="hero-text">
+    <h1 id="hero_title">A <p id="python"><mark id="mark">Python</mark></p> programozási nyelv</h1>
+  </div>
+</div>
+<br>
+<br>
+<div class="container">
+    <h1 style="font-weight: bold;">Bevezetés</h1>
+    <br>
+    <p class="bevezeto">Ez az oldal bemutatja a Python programozási nyelv történetét, illetve megtanítja annak alapjait.</p>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <h1 style="font-weight: bold; text-align: center;">Tartalomjegyzék</h1>
+    <hr>
+    <br>
+    <h2 style="font-weight: bold;"><u>Történet</u></h2>
+    <ul>
+      <li class="tjegyzek"><a href="#tortenet">Története, fejlesztője</a></li>
+    </ul>
+    <br>
+    <br>
+    <h2 style="font-weight: bold;"><u>Alapok</u></h2>
+    <a href="#adattipusok" class="tjegyzek">I. Adattípusok</a>
+    <ul>
+        <li class="tjegyzek_sub"><a href="#adattipus1">Egyszerű adattípusok</a></li>
+        <li class="tjegyzek_sub"><a href="#adattipus2">Összetett adattípusok</a></li>
+    </ul>
+    <br>
+    <a href="#elagazasok" class="tjegyzek">II. Elágazások</a>
+    <br>
+    <br>
+    <a href="#ciklusok" class="tjegyzek">III. Ciklusok</a>
+    <ul>
+      <li class="tjegyzek_sub"><a href="#for">For ciklus</a></li>
+      <li class="tjegyzek_sub"><a href="#while">While ciklus</a></li>
+    </ul>
+    <br>
+    <a href="#fuggveny" class="tjegyzek">IV. Saját függvény készítése</a>
+    <br>
+    <br>
+    <a href="#kivetelkezels" class="tjegyzek">V. Kivételkezelés</a>
+    <br>
+    <br>
+    <a href="#fajlkezeles" class="tjegyzek">VI. Fájlkezelés</a>
+    <br>
+    <br>
+    <br>
+    <hr style="width: 75%; margin: auto;">
+    <br>
+</div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<h1 style="text-align: center; font-weight: bold;" id="tortenet">TÖRTÉNETE</h1>
+<br>
+<br>
+<br>
+<div class="container">
+  <div class="row">
+    <div class="col" style="margin-right: 200px;">
+      <p style="font-size: 25px;">A Python egy <u>általános célú</u>, <u>nagyon magas szintű programozási nyelv</u>, melyet <mark id="mark2"><strong>Guido van Rossum</strong></mark> holland programozó kezdett el fejleszteni 1989 végén,
+      majd hozott nyilvánosságra 1991-ben.</p>
+      <p style="font-size: 25px;">A nyelv tervezési filozófiája az <mark id="mark2"><strong>olvashatóságot</strong></mark> és a programozói munka megkönnyítését helyezi előtérbe <u>a futási
+      sebességgel szemben.</u> Például a behúzások szintaktikailag is fontosak.</p>
+      <p style="font-size: 25px;">A Python ma a a világ legsokoldalúbb és legnépszerűbb programozási nyelveként tartják számon.  számon. <u>Egyszerű szintaxisa</u> miatt kiválóan alkalmas gyors prototípus-gyártásra és automatizálásra,
+      de robusztus könyvtárai révén a legbonyolultabb rendszerek építésére is használják.</p>
+    </div>
+    <div class="col">
+      <img src="img/creator.png" class="rounded" alt="Guido van Rossum" width="350px" height="500px">
+      <p style="font-style: italic; font-size: 20px;">Guido van Rossum, a Python megalkotója</p>
+    </div>
+  </div>
+</div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<h1 style="text-align: center; font-weight: bold;">ALAPOK</h1>
+<br>
+<br>
+<br>
+<div class="container">
+  <h2 class="alcim" id="adattipusok"><u>I. Adattípusok</u></h2>
+  <br>
+  <h3 id="adattipus1"><u>1.1 Egyszerű adattípusok</u></h3>
+  <br>
+  <br>
+  <p class="paragrafus"><code>str</code> - (string) - Szövegek adattípusa. Pl. "Hello World!"</p>
+  <p class="paragrafus">A stringek <mark id="mark2"><strong>""</mark> vagy <mark id="mark2">''</strong></mark> között szereplő szövegek. Bármelyik variáció használható.</p>
+  <br>
+  <br>
+  <p class="paragrafus"><code>int</code> - (integer) - Egész számok adattípusa. Pl. 3</p>
+  <p class="paragrafus"><code>float</code> - (floating point number) - Lebegőpontos számok adattípusa. Azon számok, melyek tizedesvesszőt tartalmaznak. Pl. 3.14</p>
+  <br>
+  <br>
+  <p class="paragrafus"><code>bool</code> - (boolean) - Logikai értékek adattípusa.</p>
+  <p class="paragrafus">Kétféle értéket vehet fel: <code>True</code> (igaz) vagy <code>False</code> (hamis).</p>
+  <br>
+  <br>
+  <h3 id="adattipus2"><u>1.2 Összetett adattípusok</u></h3>
+  <br>
+  <br>
+  <p class="paragrafus"><code>list</code> - Lista. Rendezett, módosítható gyűjtemény. Elemei különböző típusúak lehetnek, és indexekkel érhetők el.</p>
+  <p class="paragrafus">Pl. vegyes_lista = ["szia", 40, True]</p>
+  <p class="paragrafus">A lista elemeit <mark id="mark2"><strong>szögletes zárójelek []</strong></mark> közé kell írni.</p>
+  <br>
+  <br>
+  <p class="paragrafus"><code>tuple</code> - Tuple. Rendezett, nem módosítható (immutable) gyűjtemény.</p>
+  <p class="paragrafus">Pl. koordinatak = (10, 20)</p>
+  <p class="paragrafus">A tuple elemeit <mark id="mark2"><strong>kerek zárójelek ()</strong></mark> közé kell írni.</p>
+  <br>
+  <br>
+  <p class="paragrafus"><code>dict</code> - Szótár. Nem rendezett, módosítható gyűjtemény, amely egyedi kulcsokhoz rendel értékeket (kulcs-érték párok).</p>
+  <p class="paragrafus">Pl. ember = {"nev": "Anna", "kor": 30}</p>
+  <p class="paragrafus">A dictionary (szótár) elemeit <mark id="mark2"><strong>kapcsos zárójelek {}</strong></mark> közé kell írni.</p>
+  <p class="paragrafus">A kulcsokat (pl. "nev" a fenti példában) <mark id="mark2"><strong>"" vagy ''</strong></mark> közé kell írni, mivel str típusú szövegek.</p>
+  <br>
+  <br>
+  <br>
+  <h2 class="alcim" id="elagazasok"><u>II. Elágazások</u></h2>
+  <br>
+  <br>
+  <p class="paragrafus">Az elágazásokkal logikai vizsgálatokat végezhetünk.</p>
+  <p class="paragrafus">Pl. x nagyobb mint 10?</p>
+  <br>
+  <p class="paragrafus">Az elágazások a következőképpen épülnek fel:</p>
+  <p class="paragrafus"><strong><code>if</code> [feltétel]:</strong> (majd a következő TAB-olt sorba az utasítások)</p>
+  <p class="paragrafus">Fontos, hogy <u>mindig</u> <mark id="mark2"><strong>:-al kell befejezni az elágazást.</strong></mark></p>
+  <p class="paragrafus">Fontos, hogy az <code>if</code> feltétel utáni utasításokat (pl. print("x nagyobb mint 10"))<mark id="mark2"><strong>új sorba kell írni és be kell TAB-olni!</strong></mark></p>
+  <p class="paragrafus"><u>Egyéb elágazások:</u></p>
+  <ul>
+    <li id="elem"><code>elif</code> - Ha az első <code>if</code> nem igaz, akkor "alternatív opciót" adhatunk meg.</li>
+    <li id="elem"><code>else</code> - Ha semelyik <code>if</code> vagy <code>elif</code> (ha van) feltétel nem igaz, akkor az else utáni kód fog lefutni.</li>
+  </ul>
+  <br>
+  <p class="paragrafus">Kidolgozott példa:</p>
+  <img src="img/code1.png" style="margin: auto; display: block; width: 40%;">
+  <br>
+  <p class="paragrafus" style="text-align: center;">Output (eredmény): "x pontosan 5!"</p>
+  <br>
+  <br>
+  <p class="paragrafus"><u>Logikai feltételek:</u></p>
+  <ul>
+    <li id="elem">Egyenlő: <code>a == b</code></li>
+    <li id="elem">Nem egyenlő: <code>a != b</code></li>
+    <li id="elem">Kisebb mint: <code>a < b</code></li>
+    <li id="elem">Nagyobb mint: <code>a > b</code></li>
+    <li id="elem">Kisebb mint vagy egyenlő: <code>a <= b</code></li>
+    <li id="elem">Nagyobb mint vagy egyenlő: <code>a >= b</code></li>
+  </ul>
+  <br>
+  <br>
+  <h2 class="alcim" id="ciklusok"><u>III. Ciklusok</u></h2>
+  <br>
+  <h3 id="for"><u>3.1 For ciklus</u></h3>
+  <br>
+  <br>
+  <p class="paragrafus">A <code>for</code> ciklussal véges számú iterációt végezhetünk, illetve listákat, tuple-ket, szótárakat, set-eket, és stringeket járhatunk be.</p>
+  <p class="paragrafus">Ez lehet pl. elszámolás 100-ig, mindezt megoldva 2 sor kóddal. Vagy lehet egy lista összes elemének vizsgálata.</p>
+  <br>
+  <p class="paragrafus">A <code>for</code> ciklusok felépítése:</p>
+  <p class="paragrafus"><strong><code>for</code> [ciklusváltozó] <code>in range(</code>[kezdőérték], [végérték], [lépés]<code>)</code>:</strong> (majd a következő TAB-olt sorba az utasítások)</p>
+  <p class="paragrafus">Fontos itt is a <mark id="mark2"><strong>:-al zárás</strong></mark> és a <mark id="mark2"><strong>TAB-olt következő sorban lévő utasítások.</strong></mark></p>
+  <p class="paragrafus">Emelett fontos, hogy <mark id="mark2"><strong>végértéken általában "túl kell lőni"</strong></mark>, azaz ha 100-ig akarunk elszámolni akkor "101"-nek kell lennie a végértéknek.</p>
+  <br>
+  <p class="paragrafus">Kidolgozott példa:</p>
+  <img src="img/code2.png" style="margin: auto; display: block; width: 40%;">
+  <br>
+  <p class="paragrafus" style="text-align: center;">Output (eredmény): Kiíratja a számokat 1-től 100-ig.</p>
+  <br>
+  <br>
+  <p class="paragrafus">Kidolgozott példa:</p>
+  <img src="img/code3.png" style="margin: auto; display: block; width: 40%;">
+  <br>
+  <p class="paragrafus" style="text-align: center;">Output (eredmény): Kiírja a lista összes elemét.</p>
+  <br>
+  <br>
+  <h3 id="while"><u>3.2 While ciklus</u></h3>
+  <br>
+  <br>
+  <p class="paragrafus">A <code>while</code> ciklussal addig iterálhatunk, amíg egy adott feltétel igaz.</p>
+  <p class="paragrafus">Pl. x kiíratása amíg x kisebb mint 6.</p>
+  <br>
+  <p class="paragrafus">A <code>while</code> ciklusok felépítése:</p>
+  <p class="paragrafus"><code>while</code><strong> [feltétel]:</strong> (majd a következő TAB-olt sorba az utasítások)</p>
+  <p class="paragrafus">Itt is egyaránt fontos a <mark id="mark2"><strong>:-al zárás és a TAB-olás.</strong></mark></p>
+  <br>
+  <p class="paragrafus">Kidolgozott példa:</p>
+  <img src="img/code4.png" style="margin: auto; display: block; width: 35%;">
+  <br>
+  <p class="paragrafus" style="text-align: center;">Output (eredmény): Kiíratja 1-től 5-ig a számokat.</p>
+  <br>
+  <br>
+  <h2 class="alcim" id="fuggveny"><u>IV. Saját függvény készítése</u></h2>
+</div>
+</body>
+</html>
