@@ -96,7 +96,7 @@
     <a href="#fuggveny" class="tjegyzek">IV. Saját függvény készítése</a>
     <br>
     <br>
-    <a href="#kivetelkezels" class="tjegyzek">V. Kivételkezelés</a>
+    <a href="#kivetelkezeles" class="tjegyzek">V. Kivételkezelés</a>
     <br>
     <br>
     <a href="#fajlkezeles" class="tjegyzek">VI. Fájlkezelés</a>
@@ -264,7 +264,53 @@
   <br>
   <h2 class="alcim" id="fuggveny"><u>IV. Saját függvény készítése</u></h2>
   <br>
-  
+  <p class="paragrafus">A függvény egy kódrészlet, amely csak akkor fut le, ha meghívják.</p>
+  <p class="paragrafus">A függvény vissza tud adni értéket eredményként.</p>
+  <p class="paragrafus">A függvény segíti megelőzni a kód megismétlését.</p>
+  <br>
+  <h3><u>Függvény készítése</u></h3>
+  <br>
+  <p class="paragrafus"><code>def</code> <strong>sajat_fuggveny():</strong></p>
+  <p class="paragrafus" style="margin-left: 50px;">print("Hello World!")</p>
+  <p class="paragrafus">Függvény meghívása: <strong>sajat_fuggveny()</strong></p>
+  <br>
+  <p class="paragrafus"><u>Értékek visszaadása:</u></p>
+  <p class="paragrafus"><code>def</code> <strong>sajat_fuggveny(x):</strong></p>
+  <p class="paragrafus" style="margin-left: 50px;">return x + 1</p>
+  <p class="paragrafus">n = sajat_fuggveny(5)</p>
+  <p class="paragrafus">print(n)</p>
+  <p class="paragrafus">Output: 6</p>
+  <br>
+  <br>
+  <h2 class="alcim" id="kivetelkezeles"><u>V. Kivételkezelés</u></h2>
+  <br>
+  <br>
+  <p class="paragrafus">A <code>try</code> blokkba írjuk a lehetségesen hibát visszaadó kódot. (Pl. inputnál)</p>
+  <p class="paragrafus">Az <code>except</code> blokkba írjuk a hiba kezelését. (Pl. figyelmeztetés)</p>
+  <p class="paragrafus">Az <code>else</code> blokkba írjuk azt a kódot, amely akkor fut le, ha nincs hiba.</p>
+  <p class="paragrafus">A <code>finally</code> blokkba írt kód mindig lefut, függetlenül az eredménytől.</p>
+  <br>
+  <p class="paragrafus">Példa:</p>
+  <img src="img/code5.png" style="margin: auto; display: block; width: 35%;">
+  <br>
+  <br>
+  <h2 class="alcim" id="fajlkezeles"><u>VI. Fájlkezelés</u></h2>
+  <br>
+  <p class="paragrafus">Fájl megnyitása (.txt): <strong>f = </strong><code>open</code><strong>("fajlnev.txt", r, encoding = "utf-8")</strong></p>
+  <p class="paragrafus">Fájl megnyitása (.txt): <code>with open</code><strong>("fajlnev.txt") as f:</strong></p>
+  <p class="paragrafus">Fájl olvasása: <strong>f.read()</strong></p>
+  <p class="paragrafus">Sor olvasása: <strong>f.readline()</strong></p>
+  <p class="paragrafus">Fájl bezárása: <strong>f.close()</strong></p>
+  <br>
+  <p class="paragrafus">Új fájl létrehozása (írásra): <strong>f = </strong><code>open</code><strong>("newfile.txt", wt, encoding = utf-8")</strong></p>
+  <p class="paragrafus">Kiírás fájlba: <strong>f.write("Hello World!)</strong></p>
+  <br>
+  <br>
 </div>
+<footer>
+  <div class="container-fluid bg-dark">
+    <p id="footer_caption">Python oldal 2026</p>
+  </div>
+</footer>
 </body>
 </html>
